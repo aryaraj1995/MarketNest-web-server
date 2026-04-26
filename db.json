@@ -1,0 +1,107 @@
+{
+  "users": [
+    {
+      "email": "anju@gmail.com",
+      "password": "123456",
+      "id": "_BuMm6vLY1c"
+    },
+    {
+      "email": "anu@gmail.com",
+      "password": "12345678",
+      "id": "CAcRiLHXCgs"
+    },
+    {
+      "email": "arya@gmail.com",
+      "password": "7894561",
+      "id": "p82JmYkmJkc"
+    },
+    {
+      "email": "ammu@gmail.com",
+      "password": "4561237",
+      "id": "uhXjA0cEFEE"
+    }
+  ],
+  "watchlist": [
+    {
+      "id": "iwGk1A1IR40",
+      "symbol": "META",
+      "name": "Meta",
+      "price": 300,
+      "change": 2
+    }
+  ],
+  "portfolio": [
+    {
+      "id": "-wmW5AecxgY",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "price": 175,
+      "change": 2.5,
+      "quantity": 1,
+      "buyPrice": 175
+    },
+    {
+      "id": "XBlNZBlmpDQ",
+      "symbol": "AAPL",
+      "name": "Apple",
+      "price": 175,
+      "change": 2.5,
+      "quantity": 1,
+      "buyPrice": 175
+    },
+    {
+      "id": "b1K_BN6pjLI",
+      "symbol": "GOOG",
+      "name": "Google",
+      "price": 135,
+      "change": 0.8,
+      "quantity": 2,
+      "buyPrice": 135
+    },
+    {
+      "id": "UAOCahKYW9Q",
+      "symbol": "GOOG",
+      "name": "Google",
+      "price": 135,
+      "change": 0.8,
+      "quantity": 2,
+      "buyPrice": 135
+    },
+    {
+      "id": "EtidF40RQpY",
+      "symbol": "GOOG",
+      "name": "Google",
+      "price": 135,
+      "change": 0.8,
+      "quantity": 1,
+      "buyPrice": 135
+    },
+    {
+      "id": "auUFigfEn3g",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "price": 250,
+      "change": -1.2,
+      "quantity": 1,
+      "buyPrice": 250
+    },
+    {
+      "id": "jUOC5x2SnL8",
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "price": 145,
+      "change": -0.5,
+      "quantity": 2,
+      "buyPrice": 145
+    },
+    {
+      "id": 1,
+      "symbol": "AAPL",
+      "name": "Apple",
+      "price": 175,
+      "change": 2.5,
+      "quantity": 1,
+      "buyPrice": 175
+    }
+  ]
+}
